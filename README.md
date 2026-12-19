@@ -47,8 +47,6 @@ python -m venv .venv
 | `coursework_v6_tissue_segmentation.ipynb` | ноутбук с сохранёнными выводами |
 | `coursework_v6_tissue_segmentation.html` | тот же ноутбук для просмотра в браузере |
 | `outputs/splits.json` | индексы патчей каждой мозаики по частям (файл разбиения) |
-| `outputs/summary_test.csv`, `outputs/ablations_val.csv` | итоговые таблицы |
-| `outputs/unet_aug.pt`, `outputs/unet_noaug.pt` | веса обученных U-Net |
 | `requirements.txt` | зависимости |
 
 Данные в репозиторий не кладутся (`data/` в `.gitignore`).
